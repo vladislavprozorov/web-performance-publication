@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "v1.0",
-  "blocks": 6,
-  "count": 24,
-  "sha256": "b1abbe09274d845ee8f28b3e8d7768587d6525899d10f3493cce0cc9b0bd2f15",
+  "version": "v1.1",
+  "blocks": 20,
+  "count": 80,
+  "sha256": "21ddd798c1ef16778772af13179a1fd00b511d37402ef26c9ae5f222cd90f9d2",
   "pr4_campaign": "20261209T203919Z-experiment-01",
   "pr4_commit": "1b5dddd86e094d1f0a6f896f37cb4948ad3546a9",
   "pr4_records_sha256": "e991ffc6db5763ec8e4ddddcaa615bedc4a3de38a98880a27861f2aa3d1a4deb"
