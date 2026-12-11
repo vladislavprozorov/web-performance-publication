@@ -1,0 +1,27 @@
+:root {
+    --ink: #202a27;
+    --paper: #fbfaf6;
+    --accent: #244e45;
+    --line: #c9d1c9;
+}
+
+body { background: var(--paper); color: var(--ink); font-size: 1.03rem; }
+body::before { display: none; }
+body > .container { max-width: 1080px; }
+.navbar { border-bottom: 1px solid var(--line); }
+.navbar-brand { font-family: Georgia, serif; font-weight: 600; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--ink); }
+h1 { margin: .35em 0 .45em; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.07; }
+h2 { margin-top: 1.5em; font-size: 1.55rem; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+img { max-width: 100%; height: auto; }
+table { width: 100%; font-variant-numeric: tabular-nums; }
+table th, table td { padding: .5em .7em; }
+code { color: var(--accent); overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+    body { font-size: .99rem; }
+    table { font-size: .88rem; }
+    table th, table td { padding: .35rem; }
+    .navbar-brand { max-width: 75vw; font-size: 1rem; white-space: normal; }
+}

@@ -1,0 +1,22 @@
+site_name: Архитектура и скорость веб-страниц
+site_url: !ENV [SITE_URL, 'http://127.0.0.1:8000/']
+use_directory_urls: false
+theme:
+  name: mkdocs
+  custom_dir: theme
+  nav_style: light
+  highlightjs: false
+  locale: ru
+plugins:
+  - search:
+      lang: [ru, en]
+nav:
+  - Обзор: index.md
+  - Результаты: results.md
+  - Происхождение данных: version.md
+extra_css:
+  - assets/reading.css
+validation:
+  links:
+    not_found: warn
+    anchors: warn

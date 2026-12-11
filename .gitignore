@@ -1,0 +1,9 @@
+.venv/
+.cache/
+site/
+__pycache__/
+docs/results.md
+docs/version.md
+docs/assets/lcp.png
+docs/assets/summary.csv
+docs/assets/version.json
